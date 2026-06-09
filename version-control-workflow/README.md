@@ -16,4 +16,6 @@ git branch
 git commit
 git push
 git pull
+git branch -d
+git chekout -b
 ```
